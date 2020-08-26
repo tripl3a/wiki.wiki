@@ -20,7 +20,7 @@ If your remote connection crashed while you had an open screen session you have 
 
 To rename a session do:
 
-    Attach to the session in question
-    Press `ctrl` + `a`
-    Type: `sessionname <your_session_name>` – yes, the first colon is needed there, no extra spaces
-    Type `enter`
+1. Attach to the session in question
+1. Press `ctrl` + `a`
+1. Type: `sessionname <your_session_name>` – yes, the first colon is needed there, no extra spaces
+1. Type `enter`
