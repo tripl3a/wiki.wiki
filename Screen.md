@@ -22,5 +22,5 @@ To rename a session do:
 
 1. Attach to the session in question
 1. Press `ctrl` + `a`
-1. Type: `sessionname <your_session_name>` – yes, the first colon is needed there, no extra spaces
+1. Type `: sessionname <your_session_name>` – yes, the first colon is needed there, no extra spaces
 1. Type `enter`
