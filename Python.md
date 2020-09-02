@@ -17,6 +17,11 @@ $ pip freeze | grep lxml
 lxml==2.3
 ```
 
+## Some useful, non-standard packages to remember
+
+pip install pandas_profiling
+pip install git+https://github.com/WillKoehrsen/feature-selector
+
 or
 
 ```python
