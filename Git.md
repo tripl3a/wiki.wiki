@@ -74,7 +74,7 @@ git push origin master
 git rm --cached <filename>
 ```
 
-## Configure SSH (for GitLab.com)
+## Configure SSH (for GitLab.com) on Linux
 
 1.) generate a new key-pair:
 
@@ -108,3 +108,32 @@ ssh -T git@gitlab.com
 ```
 git clone git@gitlab.com:tripl3a/transfer-learning-for-hatespeech-detection.git
 ```
+
+
+## Create SSH Key for GitLab on Windows
+
+### Voraussetzungen
+
+*  Git Bash muss installiert sein
+
+### Vorgehen
+
+*  unter Windows Git Bash öffnen und eingeben:
+
+```bash
+ssh-keygen -t rsa -C "your.email@example.com" -b 4096
+```
+
+*  die eigene Mail Adresse sollte eingesetzt werden
+*  als Speicherort ist der Default gut
+*  den SSH Key ohne Passphrase erstellen (leere Eingabe) - warum siehe
+   hier:
+   https://code.visualstudio.com/docs/editor/versioncontrol#_common-questions
+*  die Datei `id_rsa.pub` anzeigen lassen (keinesfalls id_rsa ohne
+   pub), diese Datei liegt unter `C:\Users\<username>\.ssh`
+*  den inhalt der Datei in GitLab einfügen:
+  * Profilbild klicken (oben rechts)
+  * Settings
+  * SSH Keys
+  * Inhalt bei Key einfühen
+  * Add Key klicken
