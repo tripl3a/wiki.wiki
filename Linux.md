@@ -19,6 +19,7 @@ The installation script installs Homebrew to `/home/linuxbrew/.linuxbrew` using 
 Add Homebrew to your PATH in `.bashrc`:
 
 ```bash
+test -d ~/.linuxbrew && eval $(~/.linuxbrew/bin/brew shellenv)
 test -d /home/linuxbrew/.linuxbrew && eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)
 echo "" >>~/.bashrc
 echo "# Add Linuxbrew to PATH:" >>~/.bashrc
