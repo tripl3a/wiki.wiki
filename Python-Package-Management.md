@@ -1,5 +1,23 @@
 # Python Package Management
 
+## pipenv
+
+https://github.com/pypa/pipfile
+
+https://pipenv.pypa.io/en/stable/install/#installing-pipenv
+
+If you plan to install Pipenv using Homebrew or Linuxbrew you can skip making sure you’ve got Python & pip. The Homebrew/Linuxbrew installer takes care of pip for you.
+
+Installing pipenv via Homebrew or Linuxbrew will keep pipenv and all of its dependencies in an isolated virtual environment so it doesn’t interfere with the rest of your Python installation.
+
+Once you have installed Homebrew or Linuxbrew simply run:
+
+```
+$ brew install pipenv
+```
+
+
+
 ## virtualenv
 
 https://aaronlelevier.github.io/virtualenv-cheatsheet/
