@@ -16,14 +16,13 @@ The installation script installs Homebrew to `/home/linuxbrew/.linuxbrew` using 
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 ```
 
-Follow the Next steps instructions to add Homebrew to your PATH and to your bash shell profile script, either `~/.profile` on Debian/Ubuntu or `~/.bash_profile` on CentOS/Fedora/Red Hat.
-
+Add Homebrew to your PATH in `.bashrc`:
 
 ```bash
-test -d ~/.linuxbrew && eval $(~/.linuxbrew/bin/brew shellenv)
 test -d /home/linuxbrew/.linuxbrew && eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)
-test -r ~/.bash_profile && echo "eval \$($(brew --prefix)/bin/brew shellenv)" >>~/.bash_profile
-echo "eval \$($(brew --prefix)/bin/brew shellenv)" >>~/.profile
+echo "" >>~/.bashrc
+echo "# Add Linuxbrew to PATH:" >>~/.bashrc
+echo "eval \$($(brew --prefix)/bin/brew shellenv)" >>~/.bashrc
 ```
 
 This will prevent analytics from ever being sent:
