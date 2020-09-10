@@ -2,13 +2,13 @@
 
 ## Linuxbrew
 
-### Prerequisites (Debian or Ubuntu)
+### Prerequisites (Ubuntu)
 
 ```bash
 sudo apt-get install build-essential curl file git
 ```
 
-### Installation
+### Installation (Ubuntu)
 
 The installation script installs Homebrew to `/home/linuxbrew/.linuxbrew` using sudo if possible and in your home directory at `~/.linuxbrew` otherwise. Homebrew does not use sudo after installation. Using `/home/linuxbrew/.linuxbrew` allows the use of more binary packages (bottles) than installing in your personal home directory.
 
