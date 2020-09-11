@@ -8,11 +8,12 @@ https://pipenv.pypa.io/en/stable/install/#installing-pipenv
 
 ### Homebrew Installation of Pipenv
 
-If you plan to install Pipenv using Homebrew or Linuxbrew you can skip making sure you’ve got Python & pip. The Homebrew/Linuxbrew installer takes care of pip for you.
+When installing Pipenv using Homebrew/Linuxbrew:
 
-Installing pipenv via Homebrew or Linuxbrew will keep pipenv and all of its dependencies in an isolated virtual environment so it doesn’t interfere with the rest of your Python installation.
+* The installer takes care of Python & pip for you.
+* The installer keeps pipenv and all of its dependencies in an isolated virtual environment.
 
-Once you have installed Homebrew or Linuxbrew simply run:
+Once you have installed Homebrew/Linuxbrew simply run:
 
 ```
 $ brew install pipenv
@@ -26,24 +27,28 @@ $ brew upgrade pipenv
 
 ### Installing packages for your project
 
-Pipenv manages dependencies on a per-project basis. To install packages, change into your project’s directory and run:
+Change into your project's directory and run:
 
 ```
 $ cd myproject
 $ pipenv install requests
 ```
 
-Pipenv will install the excellent Requests library and create a `Pipfile` for you in your project’s directory. The `Pipfile` is used to track which dependencies your project needs in case you need to re-install them, such as when you share your project with others. 
+Pipenv will create a `Pipfile` in the project's directory.
 
 ### Using installed packages
 
-Now that Requests is installed you can create a simple `main.py` file to use it. Then you can run this script using `pipenv run`:
+Run a script:
 
 ```
 $ pipenv run python main.py
 ```
 
-Using `$ pipenv run` ensures that your installed packages are available to your script. It’s also possible to spawn a new shell that ensures all commands have access to your installed packages with `$ pipenv shell`.
+Spawn a new shell:
+
+```
+$ pipenv shell
+```
 
 ## virtualenv
 
