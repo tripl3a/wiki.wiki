@@ -2,7 +2,12 @@
 
 ## Argparse
 
-* [How can I pass a list as a command-line argument with argparse?](https://stackoverflow.com/a/15753721)
+[How can I pass a list as a command-line argument with argparse?](https://stackoverflow.com/a/15753721)
+
+```python
+parser.add_argument('-s', '--sources', nargs='*', default=None, required=False,
+    help="List of sources. Only used in update <mode>. Supply values separated by a space and without quotes.")
+```
 
 ## String Formatting
 
