@@ -2,9 +2,10 @@
 
 ## pipenv
 
-https://github.com/pypa/pipfile
+Pipfile and its sister Pipfile.lock are a replacement for the existing standard pip's requirements.txt file. To use Pipfile today, try out Pipenv. It contains the current reference implementation.
 
-https://pipenv.pypa.io/en/stable/install/#installing-pipenv
+* https://github.com/pypa/pipfile
+* https://pipenv.pypa.io/en/stable/install/#installing-pipenv
 
 ### Homebrew Installation of Pipenv
 
