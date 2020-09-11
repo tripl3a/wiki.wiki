@@ -37,6 +37,8 @@ $ pipenv install requests
 
 Pipenv will create a `Pipfile` in the project's directory.
 
+To avoid problems with subsequent path changes: `export PIPENV_VENV_IN_PROJECT=1` in your .bashrc/.zshrc (or any shell configuration file)
+
 ### Using installed packages
 
 Run a script:
