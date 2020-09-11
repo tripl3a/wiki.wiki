@@ -35,9 +35,15 @@ $ cd myproject
 $ pipenv install requests
 ```
 
-Pipenv will create a `Pipfile` in the project's directory.
+Pipenv will create a `Pipfile` in the project's directory. To avoid problems with subsequent path changes: `export PIPENV_VENV_IN_PROJECT=1` in your .bashrc/.zshrc (or any shell configuration file)
 
-To avoid problems with subsequent path changes: `export PIPENV_VENV_IN_PROJECT=1` in your .bashrc/.zshrc (or any shell configuration file)
+Install some dev-packages:
+
+```
+pipenv install -d pylint ipython ipykernel pytest
+```
+
+This section is for development requirements. So stuff like linters, unit test libraries, etc. All that is not needed on user's machine.
 
 ### Using installed packages
 
