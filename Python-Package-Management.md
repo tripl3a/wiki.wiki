@@ -59,6 +59,19 @@ Spawn a new shell:
 $ pipenv shell
 ```
 
+### Custom script shortcuts 
+
+Add `scripts` section in `Pipfile`, for instance:
+
+```
+[scripts]
+tests = "./scripts/test.sh"
+```
+
+Now `pipenv run tests` will run the `test.sh` script.
+
+Source: https://dev.to/elanorigby/i-love-pipenvs-custom-script-shortcuts-156k
+
 ## virtualenv
 
 https://aaronlelevier.github.io/virtualenv-cheatsheet/
