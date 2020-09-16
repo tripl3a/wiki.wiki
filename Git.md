@@ -1,5 +1,27 @@
 # Git commands
 
+## Squash commit history
+
+Use GitHub: https://github.blog/2016-04-01-squash-your-commits/
+
+Or use Git rebasing.
+
+## Split a PR into smaller PRs (and squash commit history)
+
+If you can't cherry-pick, b/c you want changes from multiple commits or just subparts of a single commit, do:
+
+```bash
+# create new branch for PR from feature branch
+git checkout -b pr-branch-1 feature-branch
+
+# soft reset to master
+git reset --soft master
+
+# unstage unwanted changes
+# then commit
+
+git push --set-upstream origin pr-branch
+```
 
 ## Keeping a fork up to date
 
