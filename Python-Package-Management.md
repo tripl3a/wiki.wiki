@@ -6,6 +6,7 @@ Pipfile and its sister Pipfile.lock are a replacement for the existing standard 
 
 * https://github.com/pypa/pipfile
 * https://pipenv.pypa.io/en/stable/install/#installing-pipenv
+* https://pipenv.pypa.io/en/latest/basics/
 
 ### Homebrew Installation of Pipenv
 
