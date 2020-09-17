@@ -32,6 +32,26 @@ This will prevent analytics from ever being sent:
 brew analytics off
 ```
 
+## ZSH
+
+Installing ZSH:
+
+```
+brew install zsh
+```
+
+[Set up zsh as default](https://github.com/ohmyzsh/ohmyzsh/wiki/Installing-ZSH#install-and-set-up-zsh-as-default)
+
+Installing Oh-My-Zsh:
+
+```
+sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+```
+
+Install [Powerline fonts](https://github.com/powerline/fonts)
+
+https://www.howtogeek.com/362409/what-is-zsh-and-why-should-you-use-it-instead-of-bash/
+
 ## SSH
 
 ### Allow remote access via SSH on Linux server
