@@ -20,7 +20,7 @@ git reset --soft master
 # unstage unwanted changes
 # then commit
 
-git push --set-upstream origin pr-branch
+git push --set-upstream origin pr-branch-1
 ```
 
 ## Keeping a fork up to date
