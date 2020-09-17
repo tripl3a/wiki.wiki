@@ -52,6 +52,15 @@ Install [Powerline fonts](https://github.com/powerline/fonts)
 
 https://linuxconfig.org/learn-the-basics-of-the-zsh-shell
 
+Enable command auto-correction in `~/.zshrc`:
+
+```
+#Uncomment the following line to enable command auto-correction.
+ENABLE_CORRECTION="true"
+```
+
+Install [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions/blob/master/INSTALL.md)
+
 ## SSH
 
 ### Allow remote access via SSH on Linux server
