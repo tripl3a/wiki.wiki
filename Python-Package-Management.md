@@ -83,6 +83,8 @@ Activate the virtualenv: `source .venv/bin/activate`
 
 Install multiple packages: `pip install pandas seaborn jupyter`
 
+Pin the exact package versions used to recreate the analysis: `pip freeze > requirements.txt`
+
 Install all packages from requirements.txt: `pip install -r requirements.txt`
 
 ## Conda
