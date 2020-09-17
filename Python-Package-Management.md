@@ -77,9 +77,9 @@ Source: https://dev.to/elanorigby/i-love-pipenvs-custom-script-shortcuts-156k
 
 https://aaronlelevier.github.io/virtualenv-cheatsheet/
 
-Create a virtualenv: `python3 -m venv venv`
+Create a virtualenv: `python3 -m venv .venv`
 
-Activate the virtualenv: `source venv/bin/activate`
+Activate the virtualenv: `source .venv/bin/activate`
 
 Install multiple packages: `pip install pandas seaborn jupyter`
 
