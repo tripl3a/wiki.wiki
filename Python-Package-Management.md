@@ -83,6 +83,8 @@ Activate the virtualenv: `source .venv/bin/activate`
 
 Install multiple packages: `pip install pandas seaborn jupyter`
 
+Install all packages from requirements.txt: `pip install -r requirements.txt`
+
 ## Conda
 
 Create and activate a new environment named `myenv`:
