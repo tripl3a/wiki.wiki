@@ -50,7 +50,7 @@ sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.
 
 Install [Powerline fonts](https://github.com/powerline/fonts)
 
-https://www.howtogeek.com/362409/what-is-zsh-and-why-should-you-use-it-instead-of-bash/
+https://linuxconfig.org/learn-the-basics-of-the-zsh-shell
 
 ## SSH
 
