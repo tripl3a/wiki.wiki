@@ -37,6 +37,8 @@ brew analytics off
 Installing ZSH:
 
 ```
+sudo apt install zsh
+# or:
 brew install zsh
 ```
 
