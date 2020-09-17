@@ -81,7 +81,7 @@ Create a virtualenv: `python3 -m venv .venv`
 
 Activate the virtualenv: `source .venv/bin/activate`
 
-Install multiple packages: `pip install pandas seaborn jupyter`
+Install multiple packages: `pip install pandas seaborn jupyter ipython`
 
 Pin the exact package versions used to recreate the analysis: `pip freeze > requirements.txt`
 
