@@ -27,7 +27,7 @@ git push --set-upstream origin pr-branch-1
 
 ```
 git reset --hard <old-commit-id>
-git push origin <your_branch_name> --force
+git push origin <your_branch_name> -f
 ```
 
 Note: Using this is dangerous in a collaborative environment: you're rewriting history
