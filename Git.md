@@ -23,6 +23,15 @@ git reset --soft master
 git push --set-upstream origin pr-branch-1
 ```
 
+## How can I rollback a github repository to a specific commit?
+
+```
+git reset --hard <old-commit-id>
+git push origin <your_branch_name> --force
+```
+
+Note: As written in comments below, Using this is dangerous in a collaborative environment: you're rewriting history
+
 ## Keeping a fork up to date
 
 1. Clone your fork:
