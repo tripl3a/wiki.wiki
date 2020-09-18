@@ -9,8 +9,11 @@
 
 # Auto Completion and Docstring
 
+Speed up IntelliSense: `"python.analysis.cachingLevel": "Library"` (https://github.com/microsoft/python-language-server/issues/1871)
+
 * https://stackoverflow.com/questions/49535763/command-to-toggle-docstring-in-vscode
 * https://stackoverflow.com/questions/48454981/is-there-a-quick-documentation-shortcut-for-vs-code
+
 
 # Tips and tricks
 
