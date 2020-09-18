@@ -11,6 +11,14 @@ parser.add_argument('-s', '--sources', nargs='*', default=None, required=False,
 
 ## String Formatting
 
+### Literal String Interpolation
+
+https://www.python.org/dev/peps/pep-0498/
+
+https://stackoverflow.com/questions/6930982/how-to-use-a-variable-inside-a-regular-expression/55810892#55810892
+
+### Old
+
 See https://pyformat.info/
 
 Thousand separator in format string with floats:
