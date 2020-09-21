@@ -108,6 +108,12 @@ conda install -y numpy pandas scikit-learn matplotlib seaborn plotly ipykernel
 conda install -y seaborn==0.8.1 numpy==1.14.5 pandas==0.23.1 scikit-learn==0.19.1
 ```
 
+Save all the info about packages to your folder:
+
+```
+conda list -e > requirements.txt
+```
+
 ## Jupyter
 
 To make the virtual environment available within jupyter:  
