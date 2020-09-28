@@ -1,1 +1,1 @@
-* https://martinfowler.com/articles/cd4ml.html
+* [Continuous Delivery for Machine Learning (CD4ML)](https://martinfowler.com/articles/cd4ml.html)
