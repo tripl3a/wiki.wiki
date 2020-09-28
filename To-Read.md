@@ -1,1 +1,1 @@
-* https://www.stefaanlippens.net/my_bashrc_aliases_profile_and_other_stuff/
+* https://martinfowler.com/articles/cd4ml.html
