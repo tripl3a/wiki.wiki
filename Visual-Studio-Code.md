@@ -1,3 +1,11 @@
+# Extensions
+
+* Python
+* Remote - SSH
+* Pylance
+* GitLens
+* LaTeX Workshop
+
 # Settings
 
 * disable minimap: `Editor → Minimap`
