@@ -73,6 +73,17 @@ Now `pipenv run tests` will run the `test.sh` script.
 
 Source: https://dev.to/elanorigby/i-love-pipenvs-custom-script-shortcuts-156k
 
+## Setup Pipenv from Pipfile
+
+Install the dependencies in `Pipfile` to be able to use `pipenv run ...` with the correct virtualenv:
+
+```bash
+# packages for development/test
+pipenv install --dev
+# packages for script execution
+pipenv install
+```
+
 ## virtualenv
 
 https://aaronlelevier.github.io/virtualenv-cheatsheet/
