@@ -2,3 +2,4 @@
 * [5 Skills You Need to Become a Machine Learning Engineer](https://blog.udacity.com/2016/04/5-skills-you-need-to-become-a-machine-learning-engineer.html)
 * [Modern Pandas](https://tomaugspurger.github.io/modern-1-intro.html)
 * [Seldon Core - an open source platform for deploying ML models on K8s](https://docs.seldon.io/projects/seldon-core/en/latest/index.html)
+* [How (Not) to Build Datasets and Consume Data at Your Company](https://developers.soundcloud.com/blog/how-not-to-build-datasets-and-consume-data-at-your-company)
