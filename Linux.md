@@ -42,7 +42,14 @@ sudo apt install zsh
 brew install zsh
 ```
 
-[Set up zsh as default](https://github.com/ohmyzsh/ohmyzsh/wiki/Installing-ZSH#install-and-set-up-zsh-as-default)
+[Set up zsh as default](https://github.com/ohmyzsh/ohmyzsh/wiki/Installing-ZSH#install-and-set-up-zsh-as-default) Alternatively, you can edit /etc/passwd, and change:
+```
+YOURUSERNAME:x:1000:1000:YOURUSERNAME,,,:/home/YOURUSERNAME:/bin/bash
+```
+to
+```
+YOURUSERNAME:x:1000:1000:YOURUSERNAME,,,:/home/YOURUSERNAME:/bin/zsh
+```
 
 Installing Oh-My-Zsh:
 
