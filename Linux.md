@@ -1,5 +1,13 @@
 # Linux
 
+## Filesystem
+
+Change user/group ownership of files/directories:
+
+```bash
+chown {-R} [user]{:group} [file|directory]
+```
+
 ## Linuxbrew
 
 ### Prerequisites (Ubuntu)
