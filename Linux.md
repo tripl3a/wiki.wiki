@@ -6,6 +6,8 @@ Change user/group ownership of files/directories:
 
 ```bash
 chown {-R} [user]{:group} [file|directory]
+# if you do not need to touch the user permissions and only need to set the group:
+chgrp {-R} [group] [file|directory]
 ```
 
 ## Linuxbrew
