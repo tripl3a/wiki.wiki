@@ -6,3 +6,4 @@
 * [VS Code - Create a development container](https://code.visualstudio.com/docs/remote/create-dev-container)
 * [I Like Notebooks](https://www.fast.ai/2020/10/28/code-of-conduct/)
 * [Python Inner Functions—What Are They Good For?](https://realpython.com/inner-functions-what-are-they-good-for/)
+* [Logarithmische Normalverteilung - Anwendungen](https://de.wikipedia.org/wiki/Logarithmische_Normalverteilung#Anwendungen)
