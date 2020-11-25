@@ -1,5 +1,9 @@
 # Linux
 
+## Explain Shell Commands
+
+https://explainshell.com/
+
 ## Filesystem
 
 Change user/group ownership of files/directories:
