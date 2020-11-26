@@ -7,11 +7,11 @@
 * `||`: Run if preceding command exited with a non-zero exit status.
 * `&`: Run both commands in paralell, the first in background and second in foreground.
 
-```
+```bash
 command || { echo "command failed"; exit 1; }
 ```
 
-```
+```bash
 if command ; then
     echo "Command succeeded"
 else
@@ -25,7 +25,7 @@ Processes put together with a pipe are executed in subshells (and therefore have
 
 Might be rewritten to:
 
-```
+```bash
 while ... do ... done <<< "$OUTPUT"
 ```
 
