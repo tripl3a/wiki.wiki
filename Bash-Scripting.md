@@ -1,5 +1,9 @@
 # Bash Scripting
 
+## Explain Commands
+
+https://explainshell.com/
+
 ## Cheat Sheet
 
 https://devhints.io/bash
