@@ -1,5 +1,9 @@
 # Bash Scripting
 
+## Cheat Sheet
+
+https://devhints.io/bash
+
 ## How to conditionally do something if a command succeeded or failed
 
 * `&&`: Run if preceding command exited with 0
