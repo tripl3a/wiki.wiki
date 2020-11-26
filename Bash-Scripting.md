@@ -31,7 +31,7 @@ while ... do ... done <<< "$OUTPUT"
 
 https://stackoverflow.com/a/124349
 
-# Append to list/array 
+## Append to list/array 
 
 ```bash
 $ arr=(1 2 3)
