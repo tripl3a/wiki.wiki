@@ -1,7 +1,7 @@
 Books
 
-* [Machine Learning Engineering](https://www.amazon.de/Burkov-Machine-Learning-Engineering-Andriy/dp/1777005469/ref=sr_1_1?__mk_de_DE=%EF%BF%BDM%EF%BF%BD%25u017D%EF%BF%BD%EF%BF%BD&dchild=1&keywords=machine+learning+engineering&qid=1607949349&sr=8-1)
-* [The Hundred-Page Machine Learning Book](https://www.amazon.de/Hundred-Page-Machine-Learning-Book/dp/199957950X/ref=pd_sim_nf_14_2/260-9403069-4265118?_encoding=UTF8&pd_rd_i=199957950X&pd_rd_r=82df0bdf-90f7-4186-a4e3-ebc6daa9f54d&pd_rd_w=gxGM5&pd_rd_wg=vQJQ3&pf_rd_p=af1c267b-5eca-4ce2-9546-faea78e9b1ea&pf_rd_r=CZ82ZEJTK71K6M4YB0J8&psc=1&refRID=CZ82ZEJTK71K6M4YB0J8)
+* [Machine Learning Engineering](http://www.mlebook.com/wiki/doku.php)
+* [The Hundred-Page Machine Learning Book](https://leanpub.com/theMLbook)
 
 Blogs
 
