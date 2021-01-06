@@ -100,6 +100,14 @@ Install all packages from requirements.txt: `pip install -r requirements.txt`
 
 ## Conda
 
+To see a list of all of your environments, in your Terminal window or an Anaconda Prompt, run this:
+
+```
+conda info --envs
+# or
+conda env list
+```
+
 Create and activate a new environment named `myenv`:
 ```bash
 conda create -n myenv
