@@ -19,9 +19,10 @@
 
 Speed up IntelliSense: `"python.analysis.cachingLevel": "Library"` (https://github.com/microsoft/python-language-server/issues/1871)
 
-* https://stackoverflow.com/questions/49535763/command-to-toggle-docstring-in-vscode
-* https://stackoverflow.com/questions/48454981/is-there-a-quick-documentation-shortcut-for-vs-code
-
+* `Ctrl`+`Shift`+`Enter` shows full documentation
+* Mouse hover on method shows full documentation
+* In Jupyter NBs: place "?" at end of method and run cell to show full documentation, e.g. `np.random.randint?`
+* `Ctrl` + `Space` show suggestions
 
 # Tips and tricks
 
