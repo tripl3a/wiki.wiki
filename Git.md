@@ -1,4 +1,8 @@
-# Git commands
+# Git-related Stuff
+
+| Command | Description |
+| --- | --- |
+| `git checkout --track origin/examplebranch` | checkout for Remote Branches |
 
 ## Squash commit history
 
