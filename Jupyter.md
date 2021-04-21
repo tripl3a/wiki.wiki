@@ -1,5 +1,12 @@
 # Jupyter
 
+Auto-reload Python modules:
+
+```
+%load_ext autoreload
+%autoreload 2
+```
+
 ## Lab
 
 If you use `conda`, you can install it with:
