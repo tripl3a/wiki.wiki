@@ -7,6 +7,11 @@ Auto-reload Python modules:
 %autoreload 2
 ```
 
+Use `display` to output dataframes in a for loop (instead of printing them):
+```
+from IPython.display import display
+```
+
 ## Lab
 
 If you use `conda`, you can install it with:
