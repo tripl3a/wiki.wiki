@@ -3,6 +3,8 @@
 | Command | Description |
 | --- | --- |
 | `git checkout --track origin/examplebranch` | checkout for Remote Branches |
+| `git branch -d localBranchName` | delete branch locally |
+| `git push origin --delete remoteBranchName` | delete branch remotely |
 
 ## Squash commit history
 
