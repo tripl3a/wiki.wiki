@@ -1,5 +1,9 @@
 # Linux
 
+## Collection of some commands
+
+https://gist.github.com/tripl3a/d9051b8473fcc7a44f85642121a0c6ef
+
 ## Explain Shell Commands
 
 https://explainshell.com/
