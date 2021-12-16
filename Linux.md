@@ -22,6 +22,8 @@ You can check what group a user belongs to with `groups <username>`.
 
 ## Linuxbrew
 
+**Note: Casks can only be installed on MacOS systems!**
+
 ### Prerequisites (Ubuntu)
 
 ```bash
