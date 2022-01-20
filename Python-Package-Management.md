@@ -100,8 +100,10 @@ Install all packages from requirements.txt: `pip install -r requirements.txt`
 
 ## Conda
 
-To see a list of all of your environments, in your Terminal window or an Anaconda Prompt, run this:
+* Save all the info about packages to your folder: `conda list -e > requirements.txt`
+* disable automatic base activation: conda config --set auto_activate_base false
 
+To see a list of all of your environments, in your Terminal window or an Anaconda Prompt, run this:
 ```
 conda info --envs
 # or
@@ -127,13 +129,13 @@ conda install -y numpy pandas scikit-learn matplotlib seaborn plotly ipykernel
 conda install -y seaborn==0.8.1 numpy==1.14.5 pandas==0.23.1 scikit-learn==0.19.1
 ```
 
-Save all the info about packages to your folder:
-
-```
-conda list -e > requirements.txt
-```
-
 ## Jupyter
+
+Make all conda envs available within jupyter:  
+
+```bash
+conda install jupyterlab nb_conda_kernels
+```
 
 To make the virtual environment available within jupyter:  
 ```bash
