@@ -101,7 +101,7 @@ Install all packages from requirements.txt: `pip install -r requirements.txt`
 ## Conda
 
 * Save all the info about packages to your folder: `conda list -e > requirements.txt`
-* disable automatic base activation: conda config --set auto_activate_base false
+* disable automatic base activation: `conda config --set auto_activate_base false`
 
 To see a list of all of your environments, in your Terminal window or an Anaconda Prompt, run this:
 ```
