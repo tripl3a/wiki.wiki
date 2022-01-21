@@ -1,0 +1,1 @@
+* Column wise count of NaN values: `df.isnull().sum()`
