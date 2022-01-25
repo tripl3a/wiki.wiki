@@ -1,5 +1,7 @@
 # Bash Scripting
 
+Cycle through reverse-i-search in Bash by repeatedly hitting `Ctrl` + `R`.
+
 ## Explain Commands
 
 https://explainshell.com/
