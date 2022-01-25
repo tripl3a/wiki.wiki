@@ -1,4 +1,4 @@
-# Bash Scripting
+# Bash
 
 Cycle through reverse-i-search in Bash by repeatedly hitting `Ctrl` + `R`.
 
