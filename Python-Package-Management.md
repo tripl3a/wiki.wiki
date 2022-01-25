@@ -1,5 +1,18 @@
 # Python Package Management
 
+## Poetry
+
+### Installing bash completion
+
+Problem:
+
+```
+arndt@arndt-xubuntu:~$ sudo poetry completions bash > /etc/bash_completion.d/poetry
+bash: /etc/bash_completion.d/poetry: Permission denied
+```
+
+Solution: Add `. <(poetry completions bash)` to `~/.bashrc`. Advantage: No need to remember to update completions if `poetry` is updated.
+
 ## pipenv
 
 Pipfile and its sister Pipfile.lock are a replacement for the existing standard pip's requirements.txt file. To use Pipfile today, try out Pipenv. It contains the current reference implementation.
