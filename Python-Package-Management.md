@@ -4,7 +4,7 @@
 
 ### Installing bash completion
 
-Problem:
+[Problem](https://github.com/python-poetry/poetry/issues/2295):
 
 ```
 arndt@arndt-xubuntu:~$ sudo poetry completions bash > /etc/bash_completion.d/poetry
