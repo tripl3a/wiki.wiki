@@ -94,6 +94,14 @@ Install [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions/b
 
 ## SSH
 
+## Debugging
+
+```
+ssh -v hostname
+ssh -vv hostname
+ssh -vvv hostname
+```
+
 ### Allow remote access via SSH on Linux server
 
 Check if you have the `authorized_keys` file under `~/.ssh` directory. If not:
