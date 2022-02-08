@@ -2,6 +2,13 @@
 
 Cycle through reverse-i-search in Bash by repeatedly hitting `Ctrl` + `R`.
 
+Clear/delete the current line in terminal:
+
+* You can use `Ctrl`+`U` to clear up to the beginning.
+* You can use `Ctrl`+`W` to delete just a word.
+* You can also use `Ctrl`+`C` to cancel.
+* If you want to keep the history, you can use `Alt`+`Shift`+`#` to make it a comment.
+
 ## Explain Commands
 
 https://explainshell.com/
