@@ -4,7 +4,7 @@
 | --- | --- |
 | `git merge origin/master` | merge remote master to local branch |
 | `git pull --rebase` | fast forward your master to upstream's, *then* apply your changes on top (https://stackoverflow.com/a/7200641/10254742) |
-| `git checkout --track origin/examplebranch` | checkout for Remote Branches |
+| `git checkout --track origin/examplebranch` | checkout for Remote Branches, Update: https://stackoverflow.com/a/1783426/10254742 |
 | `git branch -d localBranchName` | delete branch locally |
 | `git push origin --delete remoteBranchName` | delete branch remotely |
 
