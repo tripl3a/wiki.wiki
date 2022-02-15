@@ -4,6 +4,11 @@
 
 https://gist.github.com/tripl3a/d9051b8473fcc7a44f85642121a0c6ef
 
+## Process management
+
+* [How to check running process in Unix using command line](https://www.cyberciti.biz/faq/how-to-check-running-process-in-unix-using-command-line/)
+* [Show All Running Processes in Linux using ps/htop commands](https://www.cyberciti.biz/faq/show-all-running-processes-in-linux/)
+
 ## Explain Shell Commands
 
 https://explainshell.com/
