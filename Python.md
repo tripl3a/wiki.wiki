@@ -11,6 +11,26 @@ parser.add_argument('-s', '--sources', nargs='*', default=None, required=False,
 
 ## String Formatting
 
+### Format number to fixed width
+
+```python
+seconds = [0, 20, 40, 60, 80, 7200]
+for s in seconds:
+   print (f"{s:>04}sec")
+```
+
+Output:
+```
+0000sec
+0020sec
+0040sec
+0060sec
+0080sec
+7200sec
+```
+
+Floating point numbers: https://stackoverflow.com/a/52650045/10254742
+
 ### Literal String Interpolation
 
 https://www.python.org/dev/peps/pep-0498/
