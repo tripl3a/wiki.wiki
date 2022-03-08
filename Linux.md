@@ -11,7 +11,6 @@ https://gist.github.com/tripl3a/d9051b8473fcc7a44f85642121a0c6ef
 * List processes: `ps -aux | less`
 * Kill process: `kill -9 process_id`
 
-```
 ## Explain Shell Commands
 
 https://explainshell.com/
