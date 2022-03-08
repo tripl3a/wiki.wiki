@@ -1,3 +1,4 @@
+* To find a file in the HDFS: `hdfs dfs -ls -R / | grep [search_term]`
 * Check total size of Hive table: 
   * HDFS Cmd
     *`hdfs dfs -du -s -h hdfs://path/to/table`
