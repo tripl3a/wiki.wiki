@@ -1,5 +1,5 @@
 * To find a file in the HDFS: `hdfs dfs -ls -R / | grep [search_term]`
-* copy local folder to HDFS: `hadoop fs -copyFromLocal /path/in/linux /hdfs/path`
+* copy local folder to HDFS: `hadoop fs -put /path/in/linux /hdfs/path`
 * Check total size of Hive table: 
   * HDFS Cmd
     * `hdfs dfs -du -s -h hdfs://path/to/table`
