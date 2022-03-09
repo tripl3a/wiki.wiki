@@ -9,20 +9,13 @@ scp <options> source_path destination_path
 ```
 
 ### Commands
-| Task  | Command  |
-|---|---|
-|  Download a remote folder  |  `scp -r ec2-user@<ssh-host>:/home/letsencrypt-20180825 ./`  |
-|  Upload a file  |  `scp -i <ssh-keyfile> /tmp/hosts ec2-user@<ssh-host>:/root/`  |
-|  Upload a folder  | `scp -r /tmp/abc/ ec2-user@<ssh-host>:/root/`  |
-|  Upload with timestamps/permissions kept  |  `scp -rp /tmp/abc/ ec2-user@<ssh-host>:/root/`  |
-|  Mount remote directory as local folder  | `sshfs name@server:/path/remote_folder /path/local_folder` |
 
 ```
 scp file user@host:/path/to/file                        # copying a file to the remote system using scp command
 scp user@host:/path/to/file /local/path/to/file         # copying a file from the remote system using scp command
 
-scp file1 file2 user@host:/path/to/directory            # copying multiple files using scp command
-scp -r /path/to/directory user@host:/path/to/directory  # Copying an entire directory with scp command
+scp file1 file2 user@host:/path/to/directory/            # copying multiple files using scp command
+scp -r /path/to/directory user@host:/path/to/parent-directory/  # Copying an entire directory with scp command
 ```
 ### Conditions
 
