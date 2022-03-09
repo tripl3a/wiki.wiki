@@ -10,13 +10,11 @@ scp <options> source_path destination_path
 
 ### Commands
 
-```
-scp file user@host:/path/to/file                        # copying a file to the remote system using scp command
-scp user@host:/path/to/file /local/path/to/file         # copying a file from the remote system using scp command
+* Copy file to remote: `scp file user@host:/path/to/file`
+* Copy file from remote `scp user@host:/path/to/file /local/path/to/file`
+* Copy multiple files: `scp file1 file2 user@host:/path/to/directory/`
+* Copy entire directory: `scp -r /path/to/directory user@host:/path/to/parent-directory/` 
 
-scp file1 file2 user@host:/path/to/directory/            # copying multiple files using scp command
-scp -r /path/to/directory user@host:/path/to/parent-directory/  # Copying an entire directory with scp command
-```
 ### Conditions
 
 ```
