@@ -7,6 +7,7 @@
 | `git checkout --track origin/examplebranch` | checkout for Remote Branches, Update: https://stackoverflow.com/a/1783426/10254742 |
 | `git branch -d localBranchName` | delete branch locally |
 | `git push origin --delete remoteBranchName` | delete branch remotely |
+| `git restore --source master dirname` | copy directory from another branch without tracking it. also removes files according to source branch. |
 
 ## Squash commit history
 
