@@ -4,6 +4,12 @@
 
 https://gist.github.com/tripl3a/d9051b8473fcc7a44f85642121a0c6ef
 
+## Disk space/usage
+
+* Disk usage of sub-directories: `du -hs *`
+  * Ordered by size: `du -hs * | sort -hr`
+* Free disk space: `df -h`
+
 ## Process management
 
 * [How to check running process in Unix using command line](https://www.cyberciti.biz/faq/how-to-check-running-process-in-unix-using-command-line/)
