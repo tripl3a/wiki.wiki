@@ -9,6 +9,7 @@ https://gist.github.com/tripl3a/d9051b8473fcc7a44f85642121a0c6ef
 * Disk usage of sub-directories: `du -hs *`
   * Ordered by size: `du -hs * | sort -hr`
 * Free disk space: `df -h`
+* Recursively counting files: `find DIR_NAME -type f | wc -l`
 
 ## Process management
 
