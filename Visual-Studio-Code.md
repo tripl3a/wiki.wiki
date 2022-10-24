@@ -13,6 +13,7 @@
 
 # Settings
 
+* cycle through co-pilot suggestions: check `editor.action.inlineSuggest.showNext` and `editor.action.inlineSuggest.showPrevious` key bindings (Preferences -> Keyboard Shortcuts)
 * disable minimap: `Editor → Minimap`
 * do not open last project when VSCode is opened: `Window → Restore Windows: none` - also see https://stackoverflow.com/a/36797180/271118
 * trim trailing whitespace: `Text Editor → Files → Trim Trailing whitespace`
