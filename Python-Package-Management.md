@@ -2,11 +2,16 @@
 
 ## Poetry
 
+### Config
+
+* List settings: `poetry config --list `
+* Create the virtualenv inside the project’s root directory: `poetry config virtualenvs.in-project true`
+
 ### Installing bash completion
 
 [Problem](https://github.com/python-poetry/poetry/issues/2295):
 
-```
+```bash
 arndt@arndt-xubuntu:~$ sudo poetry completions bash > /etc/bash_completion.d/poetry
 bash: /etc/bash_completion.d/poetry: Permission denied
 ```
