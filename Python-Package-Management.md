@@ -6,6 +6,7 @@
 
 * List settings: `poetry config --list `
 * Create the virtualenv inside the project’s root directory: `poetry config virtualenvs.in-project true`
+* Activate: `source .venv/bin/activate`
 
 ### Installing bash completion
 
