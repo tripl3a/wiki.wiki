@@ -33,7 +33,8 @@ git rebase --continue
 git log --oneline | head
 
 git rebase -i HEAD~10  # adjust commit count
-# "pick" first, "squash" others (see https://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html)
+# "pick" first, "squash" others 
+# (see https://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html)
 ```
 
 ## Split a PR into smaller PRs (and squash commit history)
