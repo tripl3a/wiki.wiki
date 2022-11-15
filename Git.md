@@ -1,7 +1,5 @@
 # Git-related Stuff
 
-, 
-
 | Command | Description |
 | --- | --- |
 | `git checkout -b FEATURE` | Create and start work on a new branch called FEATURE, which will be a duplicate of the current branch. |
@@ -17,7 +15,26 @@
 
 Use GitHub: https://github.blog/2016-04-01-squash-your-commits/
 
-Or use Git rebasing.
+Or use Git rebasing:
+
+```
+# start on your feature branch
+
+# fast forward your develop to upstream's, *then* apply your changes on top 
+git pull origin develop --rebase 
+
+# if conflicts occur:
+# solve them 
+git add editedFiles
+git rebase --continue
+# maybe solve further conflicts
+
+# count commits
+git log --oneline | head
+
+git rebase -i HEAD~10  # adjust commit count
+# "pick" first, "squash" others
+```
 
 ## Split a PR into smaller PRs (and squash commit history)
 
