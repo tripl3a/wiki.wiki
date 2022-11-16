@@ -37,6 +37,8 @@ git rebase -i HEAD~10  # adjust commit count
 # (see https://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html)
 ```
 
+![Merge Method](https://github.com/tripl3a/wiki/blob/master/images/git-merge_method.png)
+
 ## Split a PR into smaller PRs (and squash commit history)
 
 If you can't cherry-pick, b/c you want changes from multiple commits or just subparts of a single commit, do:
