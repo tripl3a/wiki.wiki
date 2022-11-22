@@ -19,6 +19,22 @@ bash: /etc/bash_completion.d/poetry: Permission denied
 
 Solution: Add `. <(poetry completions bash)` to `~/.bashrc`. Advantage: No need to remember to update completions if `poetry` is updated.
 
+
+## Check Version of Python Module
+
+```bash
+$ pip freeze | grep lxml
+lxml==2.3
+```
+
+or
+
+```python
+>>> import statlib
+>>> print(statlib.__version__) 
+```
+
+
 ## virtualenv
 
 https://aaronlelevier.github.io/virtualenv-cheatsheet/
