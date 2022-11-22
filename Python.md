@@ -46,24 +46,3 @@ Thousand separator in format string with floats:
 >>>'{0:,.2f}'.format(123466666)
 '123,466,666.00'
 ```
-
-## Check Version of Python Module
-
-```bash
-$ pip freeze | grep lxml
-lxml==2.3
-```
-
-or
-
-```python
->>> import statlib
->>> print(statlib.__version__) 
-```
-
-## Some useful, non-standard packages to remember
-
-```
-pip install pandas_profiling
-pip install git+https://github.com/WillKoehrsen/feature-selector
-```
