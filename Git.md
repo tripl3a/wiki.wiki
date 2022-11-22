@@ -10,6 +10,8 @@
 | `git branch -d localBranchName` | delete branch locally |
 | `git push origin --delete remoteBranchName` | delete branch remotely |
 | `git restore --source master dirname` | copy directory from another branch without tracking it. also removes files according to source branch. |
+|`git tag -d <tag_name>`|Delete a local Git tag|
+|`git push --delete origin <tag_name>`|Delete a remote Git tag|
 
 ## Squash commit history
 
