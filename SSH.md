@@ -1,5 +1,24 @@
 # SSH
 
+## Probleme mit SSH Keys
+
+```bash
+mkdir ~/.ssh
+chmod 700 ~/.ssh
+touch ~/.ssh/authorized_keys
+chmod 644 ~/.ssh/authorized_keys
+touch ~/.ssh/known_hosts
+chmod 644 ~/.ssh/known_hosts
+touch ~/.ssh/config
+chmod 644 ~/.ssh/config
+touch ~/.ssh/id_rsa
+chmod 600 ~/.ssh/id_rsa
+touch ~/.ssh/id_rsa.pub
+chmod 644 ~/.ssh/id_rsa.pub
+```
+
+Für alle weiteren Schlüsselpaare gilt die gleiche Berechtigungsverteilung wie bei id_rsa/id_rsa.pub.
+
 ## SCP
 
 ### Usage
