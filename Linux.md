@@ -40,6 +40,10 @@ You can check what group a user belongs to with `groups <username>`.
 
 **Note: Casks can only be installed on MacOS systems!**
 
+### Install Tutorial
+
+https://www.digitalocean.com/community/tutorials/how-to-install-and-use-homebrew-on-linux
+
 ### Prerequisites (Ubuntu)
 
 ```bash
