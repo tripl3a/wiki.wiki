@@ -48,6 +48,19 @@ scp <options> source_path destination_path
 
 Source: https://devhints.io/scp
 
+### Resume scp with partially copied files
+
+By using `rsync` over `ssh`:
+
+```bash
+rsync -Pz -e ssh host:/remote/path /local/path
+```
+
+The key option is `-P`, which is the same as `--partial --progress`.  
+Other options can also be used, such as `-z` (to enable compression).  
+The manual: https://download.samba.org/pub/rsync/rsync.html
+
+
 ## Debugging
 
 ```
