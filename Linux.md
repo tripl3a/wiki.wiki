@@ -44,10 +44,10 @@ You can check what group a user belongs to with `groups <username>`.
 
 https://www.digitalocean.com/community/tutorials/how-to-install-and-use-homebrew-on-linux
 
-### Prerequisites (Ubuntu)
+### Build tools (Ubuntu)
 
 ```bash
-sudo apt-get install build-essential curl file git
+sudo apt-get install build-essential procps curl file git
 ```
 
 ### Installation (Ubuntu)
