@@ -44,10 +44,10 @@ You can check what group a user belongs to with `groups <username>`.
 
 https://www.digitalocean.com/community/tutorials/how-to-install-and-use-homebrew-on-linux
 
-### Build tools (Ubuntu)
+### Prerequisites (Ubuntu)
 
 ```bash
-sudo apt-get install build-essential procps curl file git
+sudo apt-get install build-essential curl file git
 ```
 
 ### Installation (Ubuntu)
@@ -58,13 +58,14 @@ The installation script installs Homebrew to `/home/linuxbrew/.linuxbrew` using 
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 ```
 
-Add Homebrew to your PATH in `.profile` (or `.bash_profile`):
+Add Homebrew to your PATH in `.bashrc`:
 
 ```bash
-test -d ~/.linuxbrew && eval "$(~/.linuxbrew/bin/brew shellenv)"
-test -d /home/linuxbrew/.linuxbrew && eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
-test -r ~/.bash_profile && echo "eval \"\$($(brew --prefix)/bin/brew shellenv)\"" >> ~/.bash_profile
-echo "eval \"\$($(brew --prefix)/bin/brew shellenv)\"" >> ~/.profile
+test -d ~/.linuxbrew && eval $(~/.linuxbrew/bin/brew shellenv)
+test -d /home/linuxbrew/.linuxbrew && eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)
+echo "" >>~/.bashrc
+echo "# Add Linuxbrew to PATH:" >>~/.bashrc
+echo "eval \$($(brew --prefix)/bin/brew shellenv)" >>~/.bashrc
 ```
 
 This will prevent analytics from ever being sent:
