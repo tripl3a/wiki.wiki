@@ -58,14 +58,13 @@ The installation script installs Homebrew to `/home/linuxbrew/.linuxbrew` using 
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
 ```
 
-Add Homebrew to your PATH in `.bashrc`:
+Add Homebrew to your PATH in `.profile` (or `.bash_profile`):
 
 ```bash
-test -d ~/.linuxbrew && eval $(~/.linuxbrew/bin/brew shellenv)
-test -d /home/linuxbrew/.linuxbrew && eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)
-echo "" >>~/.bashrc
-echo "# Add Linuxbrew to PATH:" >>~/.bashrc
-echo "eval \$($(brew --prefix)/bin/brew shellenv)" >>~/.bashrc
+test -d ~/.linuxbrew && eval "$(~/.linuxbrew/bin/brew shellenv)"
+test -d /home/linuxbrew/.linuxbrew && eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+test -r ~/.bash_profile && echo "eval \"\$($(brew --prefix)/bin/brew shellenv)\"" >> ~/.bash_profile
+echo "eval \"\$($(brew --prefix)/bin/brew shellenv)\"" >> ~/.profile
 ```
 
 This will prevent analytics from ever being sent:
