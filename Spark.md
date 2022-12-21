@@ -1,5 +1,13 @@
 # Spark
 
+## Grep Worker Logs
+
+TODO: adjust for spark instead of storm
+
+```
+for h in host1 host2 host3; do echo "connect $h" && ssh $h 'find ~/apache-storm/logs/workers-artifacts/topology-2-1671029153/* -name worker.log.* -print -exec zgrep -E "error|exception" {} \; > /tmp/grep_log.log' && scp $h:/tmp/grep_log.log /tmp/grep_log_$h.log; done && cat /tmp/grep_log_*.log | sort > storm_errors.log
+```
+
 ## Difference between repartition(1) and coalesce(1)
 
 `coalesce` has an issue where if you're calling it using **a number smaller than your current number of executors**, the number of executors used to process that step will be limited by the number you passed in to the coalesce function.
