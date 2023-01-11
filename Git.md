@@ -12,6 +12,8 @@
 | `git restore --source master dirname` | copy directory from another branch without tracking it. also removes files according to source branch. |
 |`git tag -d <tag_name>`|Delete a local Git tag|
 |`git push --delete origin <tag_name>`|Delete a remote Git tag|
+|`git tag <tag_name>; git push origin --tags`|Create and push a new Git tag|
+
 
 ## Squash commit history
 
