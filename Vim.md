@@ -4,7 +4,7 @@
 
 ## Log Search with Vim 
 
-Pipe to Vim: `ls -la | vim -`
+Pipe to Vim: `yarn logs -applicationId <appId> | vim -`
 
 Search in Vim: 
 - Forward: `/` + pattern/word + `enter`
@@ -15,12 +15,11 @@ Once word is found, press
 - `N` for previous ocurence
 
 Case insensitive search: 
-- `:set ignorecase`
-- or use `\c` in patter, e.g. `/\cerror`
+- either `:set ignorecase`
+- or use `\c` in pattern, e.g. `\cerror`
 
 Finding this or that:
 - `red\|green\|blue`
+- `\cerror\|\cexception`
 
 More info: https://vim.fandom.com/wiki/Search_patterns
-
-
