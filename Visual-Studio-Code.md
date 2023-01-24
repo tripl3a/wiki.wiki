@@ -1,3 +1,32 @@
+# How to set PYTHONPATH
+
+Neeeds to be set in multiple places unfortunately.
+
+In repo root create `.env` file and set:
+
+```
+PYTHONPATH="/home/username/dev/repo/src/util/"
+```
+
+In vscode's `settings.json` set:
+
+```json
+    "python.autoComplete.extraPaths": [
+        "/home/username/dev/repo/src/util/"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/username/dev/repo/src/util/"
+    ],
+    "python.linting.pylintArgs": [
+        "--disable=F0401"
+    ] 
+```
+
+Links:
+
+* https://stackoverflow.com/a/62581540/10254742
+* https://code.visualstudio.com/docs/python/environments
+
 # Code-Formatting
 
 * [use black, mypy, and pylint](https://lynn-kwong.medium.com/use-black-mypy-and-pylint-to-make-your-python-code-more-professional-b594512f4362?utm_source=pocket_mylist)
