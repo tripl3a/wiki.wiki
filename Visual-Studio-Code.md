@@ -30,7 +30,7 @@ Links:
 # Code-Formatting
 
 * [use black, mypy, and pylint](https://lynn-kwong.medium.com/use-black-mypy-and-pylint-to-make-your-python-code-more-professional-b594512f4362?utm_source=pocket_mylist)
-* `CTRL`+`SHIFT`+`I` to run black (`“python.formatting.provider”: “black”` needs to be set) 
+* `CTRL`+`SHIFT`+`F` to run black (`“python.formatting.provider”: “black”` needs to be set) 
 
 # Extensions
 
