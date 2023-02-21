@@ -16,10 +16,7 @@ In vscode's `settings.json` set:
     ],
     "python.analysis.extraPaths": [
         "/home/username/dev/repo/src/util/"
-    ],
-    "python.linting.pylintArgs": [
-        "--disable=F0401"
-    ] 
+    ]
 ```
 
 Links:
@@ -27,10 +24,11 @@ Links:
 * https://stackoverflow.com/a/62581540/10254742
 * https://code.visualstudio.com/docs/python/environments
 
-# Code-Formatting
+# Code-Linting/Formatting
 
 * [use black, mypy, and pylint](https://lynn-kwong.medium.com/use-black-mypy-and-pylint-to-make-your-python-code-more-professional-b594512f4362?utm_source=pocket_mylist)
 * `CTRL`+`SHIFT`+`F` to run black (`“python.formatting.provider”: “black”` needs to be set) 
+* Add `--disable=C` to pylint args to disable all 'Convention' (Information) messages
 
 # Extensions
 
