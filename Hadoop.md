@@ -7,3 +7,12 @@
     * By partition: `hdfs dfs -du -h hdfs://path/to/table`
     * Output columns are: `size`, `disk space consumed with all replicas`, `full_path`
   * [SQL way](https://www.legendu.net/misc/blog/get-size-of-tables-on-hdfs/#The-SQL-Query-Way)
+
+
+## Accessing Hadoop configuration from PySpark
+
+```python
+spark = SparkSession.builder.getOrCreate()
+hadoop_config = spark._jsc.hadoopConfiguration()
+```
+https://donagh.io/2020/04/08/accessing-hadoop-configuration-from-pyspark.html
