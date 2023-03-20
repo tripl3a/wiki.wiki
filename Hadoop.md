@@ -8,6 +8,17 @@
     * Output columns are: `size`, `disk space consumed with all replicas`, `full_path`
   * [SQL way](https://www.legendu.net/misc/blog/get-size-of-tables-on-hdfs/#The-SQL-Query-Way)
 
+## Check Workflow Logs
+
+```bash
+export OOZIE_URL=http://host:11000/oozie
+
+oozie job -info 0000000-230109183554472-oozie-oozi-W
+oozie job -log 0000000-230109183554472-oozie-oozi-W | grep -iE 'exception|error'
+
+yarn logs -applicationId application_1673289140254_0859 | grep -iE "exception|error"
+yarn logs -applicationId application_1673289140254_0880 | grep -B 2 -A 2 -iE "exception|error"
+```
 
 ## Accessing Hadoop configuration from PySpark
 
