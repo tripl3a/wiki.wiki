@@ -12,10 +12,11 @@
 
 ```bash
 export OOZIE_URL=http://host:11000/oozie
-
+oozie jobs
 oozie job -info 0000000-230109183554472-oozie-oozi-W
 oozie job -log 0000000-230109183554472-oozie-oozi-W | grep -iE 'exception|error'
 
+yarn application -list -appStates ALL
 yarn logs -applicationId application_1673289140254_0859 | grep -iE "exception|error"
 yarn logs -applicationId application_1673289140254_0880 | grep -B 2 -A 2 -iE "exception|error"
 ```
