@@ -30,14 +30,6 @@ Links:
 * `CTRL`+`SHIFT`+`F` to run black (`“python.formatting.provider”: “black”` needs to be set) 
 * Add `--disable=C` to pylint args to disable all 'Convention' (Information) messages
 
-# Extensions
-
-* Python
-* Remote - SSH
-* Pylance
-* GitLens
-* LaTeX Workshop
-
 # Settings
 
 * cycle through co-pilot suggestions: check `editor.action.inlineSuggest.showNext` and `editor.action.inlineSuggest.showPrevious` key bindings (Preferences -> Keyboard Shortcuts)
