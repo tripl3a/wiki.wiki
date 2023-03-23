@@ -12,6 +12,13 @@ Use `display` to output dataframes in a for loop (instead of printing them):
 from IPython.display import display
 ```
 
+
+## Auto completion
+
+* Intellisense: Type module name (e.g. sklearn), then type **dot** and press **TAB**.
+* Signature of a function: type function name and **opening bracket** then type **shift + TAB**
+
+
 ## Lab
 
 If you use `conda`, you can install it with:
