@@ -5,6 +5,12 @@
 
 ## Poetry
 
+### Delete environment
+
+* `cd` into the folder where `pyproject.toml` is
+* Run `poetry env list` (this will show you the venv for that project)
+* Then run `poetry env remove whatever-WhATeVs-py3.9` to delete it
+
 ### Config
 
 * List settings: `poetry config --list `
