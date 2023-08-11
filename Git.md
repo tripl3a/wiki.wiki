@@ -1,5 +1,7 @@
 # Git-related Stuff
 
+https://www.atlassian.com/git/tutorials/merging-vs-rebasing
+
 | Command | Description |
 | --- | --- |
 | `git checkout -b FEATURE` | Create and start work on a new branch called FEATURE, which will be a duplicate of the current branch. |
