@@ -3,6 +3,13 @@
 * https://may.la/blog/2022/07/23/python-installation-and-package-management-with-conda-and-pip/
 * https://may.la/python/conda/
 
+## Path manipulation
+
+To use local repo add before import statement: 
+```
+sys.path.insert(0, "/path/to/local/repo/")
+```
+
 ## Poetry
 
 ### Delete environment
