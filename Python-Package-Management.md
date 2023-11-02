@@ -12,6 +12,8 @@ sys.path.insert(0, "/path/to/local/repo/")
 
 ## Poetry
 
+Cheat sheet: https://gist.github.com/CarlosDomingues/b88df15749af23a463148bd2c2b9b3fb
+
 ### Analyze dependencies
 
 * Show dependency tree: `poetry show -t`
