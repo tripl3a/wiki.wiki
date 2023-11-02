@@ -18,7 +18,12 @@ sys.path.insert(0, "/path/to/local/repo/")
 * Display current and latest version of the packages installed: `poetry show --latest`
 * Checking for outdated packages: `poetry show --outdated`
 
-### Delete environment
+
+### Environment
+
+* List environments associated with project: `poetry env list`
+
+Delete environment:
 
 * `cd` into the folder where `pyproject.toml` is
 * Run `poetry env list` (this will show you the venv for that project)
