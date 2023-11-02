@@ -12,6 +12,12 @@ sys.path.insert(0, "/path/to/local/repo/")
 
 ## Poetry
 
+### Analyze dependencies
+
+* Show dependency tree: `poetry show -t`
+* Display current and latest version of the packages installed: `poetry show --latest`
+* Checking for outdated packages: `poetry show --outdated`
+
 ### Delete environment
 
 * `cd` into the folder where `pyproject.toml` is
