@@ -1,7 +1,6 @@
 # Python Package Management
 
-* https://may.la/blog/2022/07/23/python-installation-and-package-management-with-conda-and-pip/
-* https://may.la/python/conda/
+[PyEnv & Poetry - BFFs 💖](https://dev.to/mattcale/pyenv-poetry-bffs-20k6)
 
 ## Path manipulation
 
