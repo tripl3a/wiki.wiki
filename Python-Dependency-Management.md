@@ -1,6 +1,7 @@
-# Python Package Management
+# Python Dependency Management
 
-[PyEnv & Poetry - BFFs 💖](https://dev.to/mattcale/pyenv-poetry-bffs-20k6)
+* [PyEnv & Poetry - BFFs 💖](https://dev.to/mattcale/pyenv-poetry-bffs-20k6)
+* [Find unused, missing and transitive dependencies in a Python project](https://github.com/fpgmaas/deptry)
 
 ## Path manipulation
 
